@@ -1,0 +1,353 @@
+/* Hero Component - BEM Methodology */
+.hero {
+  background: url('../../assets/global-trade-infrastructure.png'),
+    linear-gradient(135deg, rgba(36, 46, 66, 1) 0%, rgba(13, 77, 165, 1) 100%);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+  text-align: center;
+  padding: 8rem 2rem 4rem;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero__content {
+  max-width: 800px;
+}
+
+.hero__logo {
+  margin-bottom: 0;
+}
+
+.hero__title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.hero__subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  color: #e1e7ef;
+}
+
+.hero__description {
+  margin-bottom: 3rem;
+}
+
+/* Allow Quill formatting to work inside hero description */
+.hero__description p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.hero__description p + p {
+  margin-top: 0.5rem;
+}
+
+.hero__description p:empty {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+.hero__description br {
+  line-height: 1.8;
+}
+
+.hero__description h1,
+.hero__description h2,
+.hero__description h3,
+.hero__description h4,
+.hero__description h5,
+.hero__description h6 {
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+.hero__description ul,
+.hero__description ol {
+  margin-bottom: 1rem;
+  padding-left: 2rem;
+  text-align: left;
+}
+
+.hero__description li {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Quill size classes */
+.hero__description .ql-size-small {
+  font-size: 0.75em;
+}
+
+.hero__description .ql-size-large {
+  font-size: 1.5em;
+}
+
+.hero__description .ql-size-huge {
+  font-size: 2.5em;
+}
+
+/* Quill alignment classes */
+.hero__description .ql-align-left {
+  text-align: left;
+}
+
+.hero__description .ql-align-center {
+  text-align: center;
+}
+
+.hero__description .ql-align-right {
+  text-align: right;
+}
+
+.hero__description .ql-align-justify {
+  text-align: justify;
+}
+
+/* Quill indent classes */
+.hero__description .ql-indent-1 {
+  padding-left: 3em;
+}
+
+.hero__description .ql-indent-2 {
+  padding-left: 6em;
+}
+
+.hero__description .ql-indent-3 {
+  padding-left: 9em;
+}
+
+.hero__description .ql-indent-4 {
+  padding-left: 12em;
+}
+
+.hero__description .ql-indent-5 {
+  padding-left: 15em;
+}
+
+.hero__description .ql-indent-6 {
+  padding-left: 18em;
+}
+
+.hero__description .ql-indent-7 {
+  padding-left: 21em;
+}
+
+.hero__description .ql-indent-8 {
+  padding-left: 24em;
+}
+
+/* Remove white background from list items */
+.hero__description li span[style*="background-color: rgb(255, 255, 255)"],
+.hero__description li span[style*="background-color: rgba(255, 255, 255"] {
+  background-color: transparent !important;
+}
+
+.hero__buttons {
+  margin-bottom: 3rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero__btn-primary {
+  background: #ffff;
+  color: #1e3a8a;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.hero__btn-primary:hover {
+  background: #e3e3e3;
+  transform: translateY(-2px);
+  color: #1e3a8a;
+}
+
+.hero__btn-secondary {
+  background: rgba(255, 255, 255, 0.10);;
+  color: #e1e7ef;
+  border: 2px solid #475569;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.hero__btn-secondary:hover {
+  border-color: #fff;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.hero__features {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.hero__feature {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #e1e7ef;
+}
+
+.hero__feature-icon {
+  color: #fbbf24;
+  font-size: 1.2rem;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 7rem 2rem 3rem;
+    min-height: 90vh;
+  }
+
+  .hero__title {
+    font-size: 3rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.35rem;
+  }
+
+  .hero__description p {
+    font-size: 1.05rem;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .hero {
+    padding: 6rem 1.5rem 3rem;
+    min-height: 80vh;
+    background-attachment: scroll;
+  }
+
+  .hero__title {
+    font-size: 2.25rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.15rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero__description {
+    margin-bottom: 2rem;
+  }
+
+  .hero__description p {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .hero__description li {
+    font-size: 1rem;
+  }
+
+  .hero__buttons {
+    flex-direction: column;
+    gap: 0.875rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero__btn-primary,
+  .hero__btn-secondary {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.875rem 1.75rem;
+    font-size: 0.95rem;
+  }
+
+  .hero__features {
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 2rem;
+  }
+
+  .hero__feature {
+    justify-content: center;
+    font-size: 0.95rem;
+  }
+
+  /* Reduce indent padding on mobile */
+  .hero__description .ql-indent-1 {
+    padding-left: 1.5em;
+  }
+
+  .hero__description .ql-indent-2 {
+    padding-left: 3em;
+  }
+
+  .hero__description .ql-indent-3 {
+    padding-left: 4.5em;
+  }
+
+  .hero__description .ql-indent-4,
+  .hero__description .ql-indent-5,
+  .hero__description .ql-indent-6,
+  .hero__description .ql-indent-7,
+  .hero__description .ql-indent-8 {
+    padding-left: 4.5em;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 5rem 1rem 2.5rem;
+    min-height: 75vh;
+  }
+
+  .hero__title {
+    font-size: 1.875rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero__description p {
+    font-size: 0.9375rem;
+  }
+
+  .hero__description li {
+    font-size: 0.9375rem;
+  }
+
+  .hero__btn-primary,
+  .hero__btn-secondary {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .hero__feature {
+    font-size: 0.875rem;
+  }
+
+  .hero__feature-icon {
+    font-size: 1rem;
+  }
+}

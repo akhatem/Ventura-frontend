@@ -1,0 +1,522 @@
+/* Contact Section Component - BEM Methodology */
+.contact-section {
+  padding: 5rem 0;
+  background: #f8fafc;
+}
+
+.contact-section__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.contact-section__title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1a365d;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.contact-section__subtitle {
+  text-align: center;
+  color: #4a5568;
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 3rem;
+}
+
+.contact-section__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+  align-items: center;
+}
+
+.contact-section__info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-section__info-title {
+  color: #1a365d;
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.contact-section__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-section__icon {
+  width: 40px;
+  height: 40px;
+  background: #e6f3ff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.contact-section__item-content {
+  /* content wrapper */
+}
+
+.contact-section__item-label {
+  display: block;
+  color: #1a365d;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.contact-section__item-value {
+  color: #4a5568;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.contact-section__form-wrapper {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.contact-section__form-title {
+  color: #1a365d;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.contact-section__form-description {
+  color: #4a5568;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.contact-section__form {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-section__form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.contact-section__input,
+.contact-section__select,
+.contact-section__textarea {
+  padding: 0.8rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.contact-section__input:focus,
+.contact-section__select:focus,
+.contact-section__textarea:focus {
+  outline: none;
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.1);
+}
+
+.contact-section__select {
+  background: white;
+  cursor: pointer;
+}
+
+.contact-section__textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.contact-section__submit-btn {
+  background: #2c5282;
+  color: white;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-section__submit-btn:hover {
+  background: #2a4d7a;
+}
+
+.contact-section__submit-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.contact-section__success {
+  background-color: #d1fae5;
+  color: #065f46;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #10b981;
+}
+
+.contact-section__error {
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #ef4444;
+}
+
+.contact-section__why-choose {
+  background: linear-gradient(135deg, #2d3748 0%, #2c5282 50%, #3182ce 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  width: 100%;
+}
+
+.contact-section__why-choose-title {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.contact-section__choose-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-section__choose-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.contact-section__choose-icon {
+  width: 6px;
+  height: 6px;
+  background: #d4af37;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.contact-section__choose-text {
+  color: #e2e8f0;
+  font-size: 0.95rem;
+}
+
+/* Quill content styling for question */
+.contact-section__question-content {
+  color: white;
+}
+
+.contact-section__question-content h1,
+.contact-section__question-content h2,
+.contact-section__question-content h3,
+.contact-section__question-content h4,
+.contact-section__question-content h5,
+.contact-section__question-content h6 {
+  color: white;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+.contact-section__question-content p {
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+.contact-section__question-content p + p {
+  margin-top: 0.5rem;
+}
+
+.contact-section__question-content p:empty {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+.contact-section__question-content ul,
+.contact-section__question-content ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.contact-section__question-content li {
+  margin-bottom: 0.5rem;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+}
+
+/* Quill alignment classes */
+.contact-section__question-content .ql-align-left {
+  text-align: left;
+}
+
+.contact-section__question-content .ql-align-center {
+  text-align: center;
+}
+
+.contact-section__question-content .ql-align-right {
+  text-align: right;
+}
+
+.contact-section__question-content .ql-align-justify {
+  text-align: justify;
+}
+
+/* Quill indent classes */
+.contact-section__question-content .ql-indent-1 {
+  padding-left: 3em;
+}
+
+.contact-section__question-content .ql-indent-2 {
+  padding-left: 6em;
+}
+
+.contact-section__question-content .ql-indent-3 {
+  padding-left: 9em;
+}
+
+.contact-section__question-content .ql-indent-4 {
+  padding-left: 12em;
+}
+
+.contact-section__question-content .ql-indent-5 {
+  padding-left: 15em;
+}
+
+.contact-section__question-content .ql-indent-6 {
+  padding-left: 18em;
+}
+
+.contact-section__question-content .ql-indent-7 {
+  padding-left: 21em;
+}
+
+.contact-section__question-content .ql-indent-8 {
+  padding-left: 24em;
+}
+
+/* Quill size classes */
+.contact-section__question-content .ql-size-small {
+  font-size: 0.75em;
+}
+
+.contact-section__question-content .ql-size-large {
+  font-size: 1.5em;
+}
+
+.contact-section__question-content .ql-size-huge {
+  font-size: 2.5em;
+}
+
+/* Remove white background from list items */
+.contact-section__question-content li span[style*="background-color: rgb(255, 255, 255)"],
+.contact-section__question-content li span[style*="background-color: rgba(255, 255, 255"] {
+  background-color: transparent !important;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .contact-section {
+    padding: 4rem 0;
+  }
+
+  .contact-section__title {
+    font-size: 2.25rem;
+  }
+
+  .contact-section__subtitle {
+    font-size: 1.05rem;
+  }
+
+  .contact-section__grid {
+    gap: 2.5rem;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 3.5rem 0;
+  }
+
+  .contact-section__container {
+    padding: 0 15px;
+  }
+
+  .contact-section__title {
+    font-size: 2rem;
+  }
+
+  .contact-section__subtitle {
+    font-size: 1rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .contact-section__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .contact-section__info-title {
+    font-size: 1.35rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .contact-section__item {
+    margin-bottom: 1.25rem;
+  }
+
+  .contact-section__form-wrapper {
+    padding: 1.75rem;
+  }
+
+  .contact-section__form-title {
+    font-size: 1.35rem;
+  }
+
+  .contact-section__form-description {
+    font-size: 0.9rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .contact-section__form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-section__input,
+  .contact-section__select,
+  .contact-section__textarea {
+    font-size: 0.9rem;
+  }
+
+  .contact-section__submit-btn {
+    width: 100%;
+    font-size: 0.95rem;
+  }
+
+  .contact-section__why-choose {
+    padding: 1.75rem;
+  }
+
+  .contact-section__why-choose-title {
+    font-size: 1.45rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .contact-section__choose-text {
+    font-size: 0.9rem;
+  }
+
+  .contact-section__question-content li {
+    font-size: 0.9rem;
+  }
+
+  /* Reduce indent padding on mobile */
+  .contact-section__question-content .ql-indent-1 {
+    padding-left: 1.5em;
+  }
+
+  .contact-section__question-content .ql-indent-2 {
+    padding-left: 3em;
+  }
+
+  .contact-section__question-content .ql-indent-3 {
+    padding-left: 4.5em;
+  }
+
+  .contact-section__question-content .ql-indent-4,
+  .contact-section__question-content .ql-indent-5,
+  .contact-section__question-content .ql-indent-6,
+  .contact-section__question-content .ql-indent-7,
+  .contact-section__question-content .ql-indent-8 {
+    padding-left: 4.5em;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 3rem 0;
+  }
+
+  .contact-section__title {
+    font-size: 1.75rem;
+  }
+
+  .contact-section__subtitle {
+    font-size: 0.9375rem;
+    margin-bottom: 2rem;
+  }
+
+  .contact-section__info-title {
+    font-size: 1.25rem;
+  }
+
+  .contact-section__form-wrapper {
+    padding: 1.5rem;
+  }
+
+  .contact-section__form-title {
+    font-size: 1.25rem;
+  }
+
+  .contact-section__form-description {
+    font-size: 0.875rem;
+  }
+
+  .contact-section__input,
+  .contact-section__select,
+  .contact-section__textarea {
+    font-size: 0.875rem;
+    padding: 0.7rem;
+  }
+
+  .contact-section__submit-btn {
+    font-size: 0.9rem;
+    padding: 0.75rem 1.75rem;
+  }
+
+  .contact-section__why-choose {
+    padding: 1.5rem;
+  }
+
+  .contact-section__why-choose-title {
+    font-size: 1.3rem;
+  }
+
+  .contact-section__choose-text {
+    font-size: 0.875rem;
+  }
+
+  .contact-section__icon {
+    width: 36px;
+    height: 36px;
+    font-size: 1.1rem;
+  }
+}

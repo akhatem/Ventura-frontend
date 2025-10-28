@@ -1,0 +1,569 @@
+/* Tiered Section Component - BEM Methodology */
+.tiered-section {
+  padding: 5rem 0;
+  background: white;
+}
+
+.tiered-section__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.tiered-section__title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.tiered-section__subtitle {
+  text-align: center;
+  color: #374151;
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 3rem;
+}
+
+.tiered-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.tiered-section__card {
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.tiered-section__card--core {
+  background: #F1F5F9;
+  border: 1px solid #bde0ff;
+}
+
+.tiered-section__card--secure {
+  background: #F1F5F9;
+  border: 1px solid #bde0ff;
+}
+
+.tiered-section__card--strategic {
+  background: #F1F5F9;
+  border: 1px solid #bde0ff;
+}
+
+.tiered-section__label {
+  background: #1e3a8a;
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+}
+
+.tiered-section__card--secure .tiered-section__label {
+  background: #1e40af;
+}
+
+.tiered-section__card--strategic .tiered-section__label {
+  background: #475569;
+}
+
+.tiered-section__card-title {
+  color: #1e3a8a;
+  margin-bottom: 0.3rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.tiered-section__card-subtitle {
+  color: #374151;
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+}
+
+.tiered-section__list {
+  list-style: none;
+}
+
+.tiered-section__list-item {
+  padding: 0.4rem 0;
+  color: #374151;
+  position: relative;
+  padding-left: 1.2rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.tiered-section__list-item::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #38a169;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.tiered-section__oem-card {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, #374151 0%, #1e3a8a 50%, #1e40af 100%);
+  color: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  margin-top: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tiered-section__oem-title {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.tiered-section__oem-description {
+  margin-bottom: 2rem;
+  color: #e1e7ef;
+  line-height: 1.6;
+}
+
+.tiered-section__oem-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.tiered-section__oem-feature {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.tiered-section__oem-bullet {
+  width: 6px;
+  height: 6px;
+  background: #fbbf24;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.tiered-section__oem-feature-text {
+  color: #e1e7ef;
+  font-size: 0.95rem;
+}
+
+/* Rich text content styling for service cards */
+.tiered-section__card-content p {
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 1.6;
+  color: #374151;
+  font-size: 0.85rem;
+}
+
+.tiered-section__card-content p + p {
+  margin-top: 0.5rem;
+}
+
+.tiered-section__card-content p:empty {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+.tiered-section__card-content br {
+  line-height: 1.6;
+}
+
+.tiered-section__card-content ul,
+.tiered-section__card-content ol {
+  margin-bottom: 0.75rem;
+  padding-left: 1.5rem;
+}
+
+.tiered-section__card-content li {
+  margin-bottom: 0.4rem;
+  color: #374151;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.tiered-section__card-content h1,
+.tiered-section__card-content h2,
+.tiered-section__card-content h3,
+.tiered-section__card-content h4,
+.tiered-section__card-content h5,
+.tiered-section__card-content h6 {
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+  color: #1e3a8a;
+}
+
+/* Remove white background from list items */
+.tiered-section__card-content li span[style*="background-color: rgb(255, 255, 255)"],
+.tiered-section__card-content li span[style*="background-color: rgba(255, 255, 255"] {
+  background-color: transparent !important;
+}
+
+/* Quill size classes */
+.tiered-section__card-content .ql-size-small {
+  font-size: 0.75em;
+}
+
+.tiered-section__card-content .ql-size-large {
+  font-size: 1.5em;
+}
+
+.tiered-section__card-content .ql-size-huge {
+  font-size: 2.5em;
+}
+
+/* Quill alignment classes for card content */
+.tiered-section__card-content .ql-align-left {
+  text-align: left;
+}
+
+.tiered-section__card-content .ql-align-center {
+  text-align: center;
+}
+
+.tiered-section__card-content .ql-align-right {
+  text-align: right;
+}
+
+.tiered-section__card-content .ql-align-justify {
+  text-align: justify;
+}
+
+/* Quill indent classes for card content */
+.tiered-section__card-content .ql-indent-1 {
+  padding-left: 3em;
+}
+
+.tiered-section__card-content .ql-indent-2 {
+  padding-left: 6em;
+}
+
+.tiered-section__card-content .ql-indent-3 {
+  padding-left: 9em;
+}
+
+.tiered-section__card-content .ql-indent-4 {
+  padding-left: 12em;
+}
+
+.tiered-section__card-content .ql-indent-5 {
+  padding-left: 15em;
+}
+
+.tiered-section__card-content .ql-indent-6 {
+  padding-left: 18em;
+}
+
+.tiered-section__card-content .ql-indent-7 {
+  padding-left: 21em;
+}
+
+.tiered-section__card-content .ql-indent-8 {
+  padding-left: 24em;
+}
+
+/* Rich text content styling for OEM card */
+.tiered-section__oem-content p {
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 1.6;
+  color: #e1e7ef;
+}
+
+.tiered-section__oem-content p + p {
+  margin-top: 0.5rem;
+}
+
+.tiered-section__oem-content p:empty {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+.tiered-section__oem-content br {
+  line-height: 1.6;
+}
+
+.tiered-section__oem-content ul,
+.tiered-section__oem-content ol {
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.tiered-section__oem-content li {
+  margin-bottom: 0.5rem;
+  color: #e1e7ef;
+  font-size: 0.95rem;
+}
+
+.tiered-section__oem-content h1,
+.tiered-section__oem-content h2,
+.tiered-section__oem-content h3,
+.tiered-section__oem-content h4,
+.tiered-section__oem-content h5,
+.tiered-section__oem-content h6 {
+  margin-bottom: 1rem;
+  line-height: 1.3;
+  color: white;
+}
+
+/* Remove white background from OEM list items */
+.tiered-section__oem-content li span[style*="background-color: rgb(255, 255, 255)"],
+.tiered-section__oem-content li span[style*="background-color: rgba(255, 255, 255"] {
+  background-color: transparent !important;
+}
+
+/* Quill size classes for OEM content */
+.tiered-section__oem-content .ql-size-small {
+  font-size: 0.75em;
+}
+
+.tiered-section__oem-content .ql-size-large {
+  font-size: 1.5em;
+}
+
+.tiered-section__oem-content .ql-size-huge {
+  font-size: 2.5em;
+}
+
+/* Quill alignment classes for OEM content */
+.tiered-section__oem-content .ql-align-left {
+  text-align: left;
+}
+
+.tiered-section__oem-content .ql-align-center {
+  text-align: center;
+}
+
+.tiered-section__oem-content .ql-align-right {
+  text-align: right;
+}
+
+.tiered-section__oem-content .ql-align-justify {
+  text-align: justify;
+}
+
+/* Quill indent classes for OEM content */
+.tiered-section__oem-content .ql-indent-1 {
+  padding-left: 3em;
+}
+
+.tiered-section__oem-content .ql-indent-2 {
+  padding-left: 6em;
+}
+
+.tiered-section__oem-content .ql-indent-3 {
+  padding-left: 9em;
+}
+
+.tiered-section__oem-content .ql-indent-4 {
+  padding-left: 12em;
+}
+
+.tiered-section__oem-content .ql-indent-5 {
+  padding-left: 15em;
+}
+
+.tiered-section__oem-content .ql-indent-6 {
+  padding-left: 18em;
+}
+
+.tiered-section__oem-content .ql-indent-7 {
+  padding-left: 21em;
+}
+
+.tiered-section__oem-content .ql-indent-8 {
+  padding-left: 24em;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .tiered-section {
+    padding: 4rem 0;
+  }
+
+  .tiered-section__title {
+    font-size: 2.25rem;
+  }
+
+  .tiered-section__subtitle {
+    font-size: 1.05rem;
+  }
+
+  .tiered-section__grid {
+    gap: 1.75rem;
+  }
+
+  .tiered-section__oem-card {
+    padding: 2rem;
+  }
+
+  .tiered-section__oem-title {
+    font-size: 1.65rem;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .tiered-section {
+    padding: 3.5rem 0;
+  }
+
+  .tiered-section__container {
+    padding: 0 15px;
+  }
+
+  .tiered-section__title {
+    font-size: 2rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .tiered-section__subtitle {
+    font-size: 1rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .tiered-section__grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .tiered-section__card {
+    padding: 1.35rem;
+  }
+
+  .tiered-section__card-title {
+    font-size: 1.1rem;
+  }
+
+  .tiered-section__card-subtitle {
+    font-size: 0.8125rem;
+  }
+
+  .tiered-section__list-item {
+    font-size: 0.8125rem;
+    padding-left: 1.1rem;
+  }
+
+  .tiered-section__card-content p,
+  .tiered-section__card-content li {
+    font-size: 0.8125rem;
+  }
+
+  .tiered-section__oem-card {
+    padding: 2rem 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .tiered-section__oem-title {
+    font-size: 1.5rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .tiered-section__oem-description {
+    margin-bottom: 1.75rem;
+    font-size: 0.95rem;
+  }
+
+  .tiered-section__oem-features {
+    grid-template-columns: 1fr;
+    gap: 0.875rem;
+  }
+
+  .tiered-section__oem-feature-text {
+    font-size: 0.9rem;
+  }
+
+  .tiered-section__oem-content p,
+  .tiered-section__oem-content li {
+    font-size: 0.9rem;
+  }
+
+  /* Reduce indent padding on mobile */
+  .tiered-section__card-content .ql-indent-1,
+  .tiered-section__oem-content .ql-indent-1 {
+    padding-left: 1.5em;
+  }
+
+  .tiered-section__card-content .ql-indent-2,
+  .tiered-section__oem-content .ql-indent-2 {
+    padding-left: 3em;
+  }
+
+  .tiered-section__card-content .ql-indent-3,
+  .tiered-section__oem-content .ql-indent-3 {
+    padding-left: 4.5em;
+  }
+
+  .tiered-section__card-content .ql-indent-4,
+  .tiered-section__card-content .ql-indent-5,
+  .tiered-section__card-content .ql-indent-6,
+  .tiered-section__card-content .ql-indent-7,
+  .tiered-section__card-content .ql-indent-8,
+  .tiered-section__oem-content .ql-indent-4,
+  .tiered-section__oem-content .ql-indent-5,
+  .tiered-section__oem-content .ql-indent-6,
+  .tiered-section__oem-content .ql-indent-7,
+  .tiered-section__oem-content .ql-indent-8 {
+    padding-left: 4.5em;
+  }
+}
+
+@media (max-width: 480px) {
+  .tiered-section {
+    padding: 3rem 0;
+  }
+
+  .tiered-section__title {
+    font-size: 1.75rem;
+  }
+
+  .tiered-section__subtitle {
+    font-size: 0.9375rem;
+    margin-bottom: 2rem;
+  }
+
+  .tiered-section__grid {
+    gap: 1.25rem;
+    margin-top: 2rem;
+  }
+
+  .tiered-section__card {
+    padding: 1.25rem;
+  }
+
+  .tiered-section__card-title {
+    font-size: 1.05rem;
+  }
+
+  .tiered-section__oem-card {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .tiered-section__oem-title {
+    font-size: 1.35rem;
+  }
+
+  .tiered-section__oem-description {
+    font-size: 0.875rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .tiered-section__oem-feature-text {
+    font-size: 0.875rem;
+  }
+}
